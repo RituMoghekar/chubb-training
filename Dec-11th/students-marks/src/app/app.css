@@ -1,0 +1,62 @@
+
+.container {
+  max-width: 650px;
+  margin: 20px auto;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+
+h2 {
+  font-size: 18px;
+}
+
+h3 {
+  font-size: 14px;
+}
+
+.parent-section {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #ddd;
+  margin: 20px 0;
+}
+
+.details {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+}
+
+.communication {
+  display: flex;
+  justify-content: space-between;
+  margin: 12px 5px;
+}
+
+.reset-button {
+  width: 100%;
+  padding: 7px;
+  margin-top: 10px;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  background: white;
+  cursor: pointer;
+}
+
+
+.reset-button:hover {
+  background-color: #eee;
+  border-color: #999;
+}
+
+.reset-button:active {
+  background-color: #ddd;
+}

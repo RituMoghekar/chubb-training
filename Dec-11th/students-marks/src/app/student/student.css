@@ -1,0 +1,42 @@
+
+.student-section {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.subject-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 0;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.controls span {
+  min-width: 20px;
+  text-align: center;
+}
+
+button {
+  width: 25px;
+  height: 25px;
+  border: 1px solid #ddd;
+  border-radius: 50%;
+  background: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #eee;
+  border-color: #999;
+}
+
+button:active {
+  background-color: #ddd;
+}

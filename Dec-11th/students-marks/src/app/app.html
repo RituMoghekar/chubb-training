@@ -1,0 +1,50 @@
+
+<div class="container">
+
+  <h2>Student Marks Management</h2>
+
+  <div class="parent-section">
+
+    <h3>Parent Component - Result Summary</h3>
+
+    <hr>
+
+    <div class="details">
+      <span>Student Name</span>
+      <span>{{ studentName }}</span>
+    </div>
+
+    <div class="details">
+      <span>Total Marks</span>
+      <span>{{ totalMarks }} / 300</span>
+    </div>
+
+    <div class="details">
+      <span>Percentage</span>
+      <span>{{ (totalMarks / 300) * 100 }}%</span>
+    </div>
+
+    <div class="details">
+      <span>Result</span>
+      <span>{{ result }}</span>
+    </div>
+
+  </div>
+
+  <div class="communication">
+    <span>↓ input()</span>
+    <span>↑ output()</span>
+  </div>
+
+  <app-student
+    [mathematics]="mathematics"
+    [science]="science"
+    [english]="english"
+    (marksChanged)="updateMarks($event)">
+  </app-student>
+
+  <button class="reset-button" (click)="resetMarks()">
+    Reset Marks
+  </button>
+
+</div>
