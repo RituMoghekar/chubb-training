@@ -1,0 +1,164 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Projects\\ConsoleApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5708E65E-3AA3-4E2B-B72B-FF336C8CB751}|ConsoleApp1\\ConsoleApp1.csproj|d:\\projects\\consoleapp1\\consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5708E65E-3AA3-4E2B-B72B-FF336C8CB751}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5708E65E-3AA3-4E2B-B72B-FF336C8CB751}|ConsoleApp1\\ConsoleApp1.csproj|d:\\projects\\consoleapp1\\consoleapp1\\hotelroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5708E65E-3AA3-4E2B-B72B-FF336C8CB751}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\hotelroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5708E65E-3AA3-4E2B-B72B-FF336C8CB751}|ConsoleApp1\\ConsoleApp1.csproj|d:\\projects\\consoleapp1\\consoleapp1\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5708E65E-3AA3-4E2B-B72B-FF336C8CB751}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5708E65E-3AA3-4E2B-B72B-FF336C8CB751}|ConsoleApp1\\ConsoleApp1.csproj|d:\\projects\\consoleapp1\\consoleapp1\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5708E65E-3AA3-4E2B-B72B-FF336C8CB751}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5708E65E-3AA3-4E2B-B72B-FF336C8CB751}|ConsoleApp1\\ConsoleApp1.csproj|d:\\projects\\consoleapp1\\consoleapp1\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5708E65E-3AA3-4E2B-B72B-FF336C8CB751}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5708E65E-3AA3-4E2B-B72B-FF336C8CB751}|ConsoleApp1\\ConsoleApp1.csproj|d:\\projects\\consoleapp1\\consoleapp1\\rectangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5708E65E-3AA3-4E2B-B72B-FF336C8CB751}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\rectangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5708E65E-3AA3-4E2B-B72B-FF336C8CB751}|ConsoleApp1\\ConsoleApp1.csproj|d:\\projects\\consoleapp1\\consoleapp1\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5708E65E-3AA3-4E2B-B72B-FF336C8CB751}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5708E65E-3AA3-4E2B-B72B-FF336C8CB751}|ConsoleApp1\\ConsoleApp1.csproj|d:\\projects\\consoleapp1\\consoleapp1\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5708E65E-3AA3-4E2B-B72B-FF336C8CB751}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HotelRoom.cs",
+              "DocumentMoniker": "D:\\Projects\\ConsoleApp1\\ConsoleApp1\\HotelRoom.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\HotelRoom.cs",
+              "ToolTip": "D:\\Projects\\ConsoleApp1\\ConsoleApp1\\HotelRoom.cs*",
+              "RelativeToolTip": "ConsoleApp1\\HotelRoom.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T12:20:07.947Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Book.cs",
+              "DocumentMoniker": "D:\\Projects\\ConsoleApp1\\ConsoleApp1\\Book.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Book.cs",
+              "ToolTip": "D:\\Projects\\ConsoleApp1\\ConsoleApp1\\Book.cs",
+              "RelativeToolTip": "ConsoleApp1\\Book.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAswCYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T12:18:52.729Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Vehicle.cs",
+              "DocumentMoniker": "D:\\Projects\\ConsoleApp1\\ConsoleApp1\\Vehicle.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Vehicle.cs",
+              "ToolTip": "D:\\Projects\\ConsoleApp1\\ConsoleApp1\\Vehicle.cs",
+              "RelativeToolTip": "ConsoleApp1\\Vehicle.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T12:18:39.117Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Rectangle.cs",
+              "DocumentMoniker": "D:\\Projects\\ConsoleApp1\\ConsoleApp1\\Rectangle.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Rectangle.cs",
+              "ToolTip": "D:\\Projects\\ConsoleApp1\\ConsoleApp1\\Rectangle.cs",
+              "RelativeToolTip": "ConsoleApp1\\Rectangle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T12:18:09.738Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\Projects\\ConsoleApp1\\ConsoleApp1\\Student.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Student.cs",
+              "ToolTip": "D:\\Projects\\ConsoleApp1\\ConsoleApp1\\Student.cs",
+              "RelativeToolTip": "ConsoleApp1\\Student.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAqwB0AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T12:17:54.755Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Projects\\ConsoleApp1\\ConsoleApp1\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Program.cs",
+              "ToolTip": "D:\\Projects\\ConsoleApp1\\ConsoleApp1\\Program.cs*",
+              "RelativeToolTip": "ConsoleApp1\\Program.cs*",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAQwIQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T11:27:11.979Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Calculator.cs",
+              "DocumentMoniker": "D:\\Projects\\ConsoleApp1\\ConsoleApp1\\Calculator.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Calculator.cs",
+              "ToolTip": "D:\\Projects\\ConsoleApp1\\ConsoleApp1\\Calculator.cs",
+              "RelativeToolTip": "ConsoleApp1\\Calculator.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAABcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T12:05:52.647Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\Projects\\ConsoleApp1\\ConsoleApp1\\Employee.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Employee.cs",
+              "ToolTip": "D:\\Projects\\ConsoleApp1\\ConsoleApp1\\Employee.cs",
+              "RelativeToolTip": "ConsoleApp1\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T11:37:46.776Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
