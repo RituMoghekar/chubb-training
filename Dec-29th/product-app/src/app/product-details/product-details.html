@@ -1,0 +1,40 @@
+<button routerLink="/products">
+  Back to Products
+</button>
+
+@if (loading()) {
+  <p>Loading product...</p>
+}
+
+@if (errorMessage()) {
+  <p class="error">{{ errorMessage() }}</p>
+}
+
+@if (product(); as p) {
+
+  <div class="details">
+
+    <img [src]="p.thumbnail"
+         [alt]="p.title">
+
+    <div class="info">
+
+      <h2>{{ p.title }}</h2>
+
+      <p>{{ p.description }}</p>
+
+      <p><strong>Category:</strong> {{ p.category }}</p>
+
+      <h2>₹ {{ p.price }}</h2>
+
+      <p><strong>Available Stock:</strong> {{ p.stock }}</p>
+
+      <button [routerLink]="['/products/edit', p.id]">
+        Edit Product
+      </button>
+
+    </div>
+
+  </div>
+
+}

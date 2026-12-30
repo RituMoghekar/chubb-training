@@ -1,0 +1,69 @@
+<h2>
+  {{ productId !== null ? 'Edit Product' : 'Add Product' }}
+</h2>
+
+@if (errorMessage) {
+  <p class="error">{{ errorMessage }}</p>
+}
+
+<form [formGroup]="productForm"
+      (ngSubmit)="saveProduct()">
+
+  <label>Title</label>
+  <input type="text" formControlName="title">
+
+  @if (productForm.controls.title.touched &&
+       productForm.controls.title.invalid) {
+    <small>Title is required.</small>
+  }
+
+  <label>Description</label>
+  <textarea formControlName="description"></textarea>
+
+  @if (productForm.controls.description.touched &&
+       productForm.controls.description.invalid) {
+    <small>Description is required.</small>
+  }
+
+  <label>Category</label>
+  <input type="text" formControlName="category">
+
+  @if (productForm.controls.category.touched &&
+       productForm.controls.category.invalid) {
+    <small>Category is required.</small>
+  }
+
+  <label>Price</label>
+  <input type="number"
+         step="0.01"
+         formControlName="price">
+
+  @if (productForm.controls.price.touched &&
+       productForm.controls.price.invalid) {
+    <small>Price must be greater than 0.</small>
+  }
+
+  <label>Stock</label>
+  <input type="number"
+         step="1"
+         formControlName="stock">
+
+  @if (productForm.controls.stock.touched &&
+       productForm.controls.stock.invalid) {
+    <small>Stock must be 0 or greater.</small>
+  }
+
+  <label>Image URL</label>
+  <input type="text" formControlName="thumbnail">
+
+  @if (productForm.controls.thumbnail.touched &&
+       productForm.controls.thumbnail.invalid) {
+    <small>Enter a valid HTTP or HTTPS image URL.</small>
+  }
+
+  <div class="buttons">
+    <button type="submit">Save</button>
+    <button type="button" (click)="cancel()">Cancel</button>
+  </div>
+
+</form>

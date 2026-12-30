@@ -1,0 +1,60 @@
+<div class="heading">
+  <h2>Product List</h2>
+
+  <button routerLink="/products/add">
+    Add Product
+  </button>
+</div>
+
+<p>Total Products: {{ products().length }}</p>
+
+@if (errorMessage()) {
+  <p class="error">{{ errorMessage() }}</p>
+}
+
+<div class="products">
+
+  @for (product of products(); track product.id) {
+
+    <div class="card">
+
+      <img [src]="product.thumbnail"
+           [alt]="product.title">
+
+      <h3>{{ product.title }}</h3>
+
+      <p>{{ product.description }}</p>
+
+      <p>Category: {{ product.category }}</p>
+
+      <h3>₹ {{ product.price }}</h3>
+
+      <p>Stock: {{ product.stock }}</p>
+
+      <div class="actions">
+
+        <button [routerLink]="['/products', product.id]">
+          View Details
+        </button>
+
+        <button [routerLink]="['/products/edit', product.id]">
+          Edit
+        </button>
+
+        <button (click)="deleteProduct(product.id)">
+          Delete
+        </button>
+
+      </div>
+
+    </div>
+
+  } @empty {
+
+    @if (!errorMessage()) {
+      <p>No products available.</p>
+    }
+
+  }
+
+</div>

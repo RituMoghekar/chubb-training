@@ -1,0 +1,16 @@
+header {
+  background: #222;
+  padding: 18px;
+}
+
+header a {
+  color: white;
+  text-decoration: none;
+  font-size: 22px;
+}
+
+main {
+  padding: 20px;
+  max-width: 1200px;
+  margin: auto;
+}
