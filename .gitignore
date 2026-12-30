@@ -1,0 +1,16 @@
+# Angular
+node_modules/
+.angular/
+dist/
+
+# .NET
+bin/
+obj/
+.vs/
+TestResults/
+*.user
+*.suo
+
+# Environment
+.env
+.env.*
